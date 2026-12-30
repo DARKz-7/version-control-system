@@ -1,0 +1,4 @@
+minivcs
+*.exe
+.minivcs/
+__pycache__/
